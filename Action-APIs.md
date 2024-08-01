@@ -1,12 +1,10 @@
-## Action APIs
-
 ## Create Reaction for Action
 
 This API allows a user to add a new reaction to an action.
 
 ### Request
 
-POST /actions/{action-id}/reactions
+`POST /actions/{action-id}/reactions`
 
 The following table lists the optional request attributes.
 
