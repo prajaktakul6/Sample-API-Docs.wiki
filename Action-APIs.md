@@ -8,12 +8,12 @@ This API allows a user to add a new reaction to an action.
 
 The following table lists the optional request attributes.
 
-| Attribute | Type |  Description |
-|-----------|------|--------------|
-|`shortName` | String | The primary short name of the emoji to add—see [emoji](https://developer.atlassian.com/cloud/trello/rest/intro/#emoji). |
-| `skinVariation` | String | The skin variation of the emoji to add—see [emoji](https://developer.atlassian.com/cloud/trello/rest/intro/#emoji). |
-| `native` | String | The emoji to add as a native unicode emoji—see [emoji](https://developer.atlassian.com/cloud/trello/rest/intro/#emoji). |
-| `unified` | String | The unified value of the emoji to add—see [emoji](https://developer.atlassian.com/cloud/trello/rest/intro/#emoji). |
+| Attribute       | Type   | Description                                                                                                             |
+| --------------- | ------ | ----------------------------------------------------------------------------------------------------------------------- |
+| `shortName`     | String | The primary short name of the emoji to add—see [emoji](https://developer.atlassian.com/cloud/trello/rest/intro/#emoji). |
+| `skinVariation` | String | The skin variation of the emoji to add—see [emoji](https://developer.atlassian.com/cloud/trello/rest/intro/#emoji).     |
+| `native`        | String | The emoji to add as a native unicode emoji—see [emoji](https://developer.atlassian.com/cloud/trello/rest/intro/#emoji). |
+| `unified`       | String | The unified value of the emoji to add—see [emoji](https://developer.atlassian.com/cloud/trello/rest/intro/#emoji).      |
 
 ### Examples
 
@@ -47,13 +47,13 @@ This API allows users to get a list for an Action.
 
 The following table lists the default response attributes.
 
-| Attribute | Type |  Description |
-|-----------|------|--------------|
-| `id`      | String | The list ID. |
-| `name`    | String | The name of the list. |
-| `closed`  | Boolean | Indicates whether the list is closed. |
+| Attribute    | Type    | Description                               |
+| ------------ | ------- | ----------------------------------------- |
+| `id`         | String  | The list ID.                              |
+| `name`       | String  | The name of the list.                     |
+| `closed`     | Boolean | Indicates whether the list is closed.     |
 | `subscribed` | Boolean | Indicates whether the list is subscribed. |
-| `limits`  | Object | The limits for the list. |
+| `limits`     | Object  | The limits for the list.                  |
 
 ### Examples
 
@@ -91,8 +91,8 @@ This API allows users to update a particular action. Only comment actions can be
 
 The following table lists the required request attributes.
 
-| Attribute | Type |  Description |
-|-----------|------|--------------|
+| Attribute | Type   | Description                   |
+| --------- | ------ | ----------------------------- |
 | `text`    | String | The new text for the comment. |
 
 ### Examples
@@ -132,10 +132,3 @@ DEL /actions/12345
 200 OK
 Success
 ```
-
-
-
-
-
-
-
