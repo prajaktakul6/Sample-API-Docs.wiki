@@ -20,10 +20,10 @@ The following table lists the optional request attributes.
 *Client Request*
 ```json
 {
-  "shortName": "<string>",
-  "skinVariation": "<string>",
-  "native": "<string>",
-  "unified": "<string>"
+  "shortName": "Smiling face",
+  "skinVariation": "medium-light skin tone",
+  "native": "U+1F642",
+  "unified": "Slightly_Smiling_face"
 }
 ```
 
@@ -31,4 +31,111 @@ The following table lists the optional request attributes.
 
 ```json
 200 OK
+{
+  "id": 12345
+}
 ```
+
+## Get the List for an Action
+
+This API allows users to get a list for an Action.
+
+### Request
+`GET /actions/{action-id}/list`
+
+### Response
+
+The following table lists the default response attributes.
+
+| Attribute | Type |  Description |
+|-----------|------|--------------|
+| `id`      | String | The list ID. |
+| `name`    | String | The name of the list. |
+| `closed`  | Boolean | Indicates whether the list is closed. |
+| `subscribed` | Boolean | Indicates whether the list is subscribed. |
+| `limits`  | Object | The limits for the list. |
+
+### Examples
+
+*Client Request*
+```json
+GET /actions/12345/list
+```
+
+*Server Response*
+```json
+{
+    "id": "5abbe4b7ddc1b351ef961414",
+    "name": "Things to buy today",
+    "closed": true,
+    "subscribed": true,
+    "limits": {
+        "attachments": {
+            "perBoard": {
+                "status": "ok",
+                "disableAt": 36000,
+                "warnAt": 32400
+            }
+        }
+    }
+}
+```
+
+## Update an Action
+
+This API allows users to update a particular action. Only comment actions can be updated.
+
+### Request
+
+`PUT /actions/{id}`
+
+The following table lists the required request attributes.
+
+| Attribute | Type |  Description |
+|-----------|------|--------------|
+| `text`    | String | The new text for the comment. |
+
+### Examples
+
+*Client Request*
+
+```json
+PUT /actions/12345
+{
+  "text": "This comment is now updated with this action."
+}  
+```
+
+*Server Response*
+
+```json
+200 OK
+```
+
+## Delete Action
+
+This API allows users to delete an action.
+
+### Request
+
+`DEL /actions/{action-id}`
+
+### Examples
+
+*Client Request*
+```json
+DEL /actions/12345
+```
+
+*Server Response*
+```json
+200 OK
+Success
+```
+
+
+
+
+
+
+
