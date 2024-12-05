@@ -231,3 +231,17 @@ Status Code | Description
 }
 ```
 
+## Rate Limits
+Plan | Limit
+-- | --
+Free Plan | 6 tps
+Pro Plan | 2,000 tps
+
+Requests exceeding the limit will return a `429 Too Many Requests` error.
+
+
+## Best Practices
+
+- Cache responses to minimize redundant API calls.
+- Handle rate-limiting errors gracefully and retry after the specified time.
+- Use HTTPS for secure communication.
