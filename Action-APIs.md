@@ -215,7 +215,7 @@ Status Code | Description
 -- | --
 200 | Request was successful.
 400 | Bad request. Missing or invalid fields.
-401 | Unauthorized. Invalid API key.
+401 | Unauthorized. Invalid Authentication Parameters.
 404 | Resource not found.
 500 | Internal server error.
 
