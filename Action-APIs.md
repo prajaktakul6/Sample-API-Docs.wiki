@@ -14,7 +14,7 @@ All API requests require an access token. You can obtain your access token by si
 ### Header Example
 `Action-Authentication: {YOUR_ACCESS_TOKEN}`
 
-## Endpoints
+## API Endpoints
 
 ### Create Reaction for Action
 
