@@ -28,10 +28,10 @@ The following table lists the optional request attributes.
 
 | Attribute       | Type   | Description                                                                                                             |
 | --------------- | ------ | ----------------------------------------------------------------------------------------------------------------------- |
-| `shortName`     | String | The primary short name of the emoji to add—see [emoji](https://developer.atlassian.com/cloud/trello/rest/intro/#emoji). |
-| `skinVariation` | String | The skin variation of the emoji to add—see [emoji](https://developer.atlassian.com/cloud/trello/rest/intro/#emoji).     |
-| `native`        | String | The emoji to add as a native unicode emoji—see [emoji](https://developer.atlassian.com/cloud/trello/rest/intro/#emoji). |
-| `unified`       | String | The unified value of the emoji to add—see [emoji](https://developer.atlassian.com/cloud/trello/rest/intro/#emoji).      |
+| `shortName`     | String | The primary short name of the emoji to add. |
+| `skinVariation` | String | The skin variation of the emoji to add.     |
+| `native`        | String | The emoji to add as a native unicode emoji. |
+| `unified`       | String | The unified value of the emoji to add.      |
 
 #### Examples
 
